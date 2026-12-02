@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-01T01:37:28.517193",
-  "total_articles": 1185,
+  "generated_at": "2026-12-02T01:51:50.108525",
+  "total_articles": 1259,
   "by_category": {
-    "General": 1162,
-    "AI & Tech": 5,
+    "General": 1232,
+    "Business & Policy": 11,
+    "AI & Tech": 6,
     "Hardware & Chips": 2,
-    "Business & Policy": 8,
     "EV & Auto": 8
   },
   "top_sources": {
-    "Wikipedia": 1185
+    "Wikipedia": 1259
   }
 }
