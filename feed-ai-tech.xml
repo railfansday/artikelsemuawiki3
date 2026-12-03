@@ -4,8 +4,26 @@
     <title>Portal Berita - AI & Tech</title>
     <link>https://railfansday.github.io/artikelsemuawiki3/</link>
     <description>Curated news feed for AI & Tech.</description>
-    <lastBuildDate>Wed, 02 Dec 2026 01:51:50 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:48:00 -0000</lastBuildDate>
     
+            <item>
+                <title>Wikipedia Overview: OpenAI</title>
+                <link>https://railfansday.github.io/artikelsemuawiki3/artikel/wikipedia-overview-openai-3399.html</link>
+                <guid>https://railfansday.github.io/artikelsemuawiki3/artikel/wikipedia-overview-openai-3399.html</guid>
+                <description>Topic Description: American artificial intelligence company OpenAI Group PBC is an American artificial intelligence (AI) public benefit corporation (PBC) headquartered in San Francisco, California. It develops generative AI models, particularly its generative pre-trained transfor...</description>
+            </item>
+            <item>
+                <title>Wikipedia Overview: Google News</title>
+                <link>https://railfansday.github.io/artikelsemuawiki3/artikel/wikipedia-overview-google-news-3200.html</link>
+                <guid>https://railfansday.github.io/artikelsemuawiki3/artikel/wikipedia-overview-google-news-3200.html</guid>
+                <description>Topic Description: News aggregator website and app Google News is a news aggregator service within Google Search. It presents a continuous flow of links to articles organized from thousands of publishers and magazines. Google first introduced the service September 2002. The initi...</description>
+            </item>
+            <item>
+                <title>Wikipedia Overview: ChatGPT</title>
+                <link>https://railfansday.github.io/artikelsemuawiki3/artikel/wikipedia-overview-chatgpt-3174.html</link>
+                <guid>https://railfansday.github.io/artikelsemuawiki3/artikel/wikipedia-overview-chatgpt-3174.html</guid>
+                <description>Topic Description: Generative AI chatbot by OpenAI ChatGPT is a generative artificial intelligence (AI) chatbot developed by OpenAI. It uses large language models – specifically generative pre-trained transformers (GPTs) – to generate text in response to user prompts. ChatGPT pop...</description>
+            </item>
             <item>
                 <title>Wikipedia Overview: Google Search</title>
                 <link>https://railfansday.github.io/artikelsemuawiki3/artikel/wikipedia-overview-google-search-2966.html</link>
@@ -38,12 +56,6 @@ Claude Lorrain, French landscape painter, draughtsman and etcher traditiona...</
                 <link>https://railfansday.github.io/artikelsemuawiki3/artikel/wikipedia-overview-google-2484.html</link>
                 <guid>https://railfansday.github.io/artikelsemuawiki3/artikel/wikipedia-overview-google-2484.html</guid>
                 <description>Topic Description: American multinational technology company Google LLC is an American multinational technology corporation focused on information technology, online advertising, search engine technology, email, cloud computing, software, quantum computing, e-commerce, consumer e...</description>
-            </item>
-            <item>
-                <title>Wikipedia Overview: OpenAI</title>
-                <link>https://railfansday.github.io/artikelsemuawiki3/artikel/wikipedia-overview-openai-2104.html</link>
-                <guid>https://railfansday.github.io/artikelsemuawiki3/artikel/wikipedia-overview-openai-2104.html</guid>
-                <description>Topic Description: American artificial intelligence company OpenAI Group PBC is an American artificial intelligence (AI) public benefit corporation (PBC) headquartered in San Francisco, California. It develops generative AI models, particularly its generative pre-trained transfor...</description>
             </item>
 </channel>
 </rss>
