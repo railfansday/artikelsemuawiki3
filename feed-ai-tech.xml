@@ -4,8 +4,20 @@
     <title>Portal Berita - AI & Tech</title>
     <link>https://railfansday.github.io/artikelsemuawiki3/</link>
     <description>Curated news feed for AI & Tech.</description>
-    <lastBuildDate>Thu, 03 Dec 2026 06:48:00 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 07:40:57 -0000</lastBuildDate>
     
+            <item>
+                <title>Wikipedia Overview: Google Chrome</title>
+                <link>https://railfansday.github.io/artikelsemuawiki3/artikel/wikipedia-overview-google-chrome-3666.html</link>
+                <guid>https://railfansday.github.io/artikelsemuawiki3/artikel/wikipedia-overview-google-chrome-3666.html</guid>
+                <description>Topic Description: Web browser developed by Google Google Chrome is a cross-platform web browser developed by Google. It was launched in September 2008 for Microsoft Windows, built with free and open-source (FOSS) components from Apple WebKit and Mozilla Firefox. Versions for Lin...</description>
+            </item>
+            <item>
+                <title>Wikipedia Overview: Google</title>
+                <link>https://railfansday.github.io/artikelsemuawiki3/artikel/wikipedia-overview-google-3637.html</link>
+                <guid>https://railfansday.github.io/artikelsemuawiki3/artikel/wikipedia-overview-google-3637.html</guid>
+                <description>Topic Description: American multinational technology company Google LLC is an American multinational technology corporation focused on information technology, online advertising, search engine technology, email, cloud computing, software, quantum computing, e-commerce, consumer e...</description>
+            </item>
             <item>
                 <title>Wikipedia Overview: OpenAI</title>
                 <link>https://railfansday.github.io/artikelsemuawiki3/artikel/wikipedia-overview-openai-3399.html</link>
@@ -44,18 +56,6 @@ Claude Lorrain, French landscape painter, draughtsman and etcher traditiona...</
                 <link>https://railfansday.github.io/artikelsemuawiki3/artikel/wikipedia-overview-anthropic-2869.html</link>
                 <guid>https://railfansday.github.io/artikelsemuawiki3/artikel/wikipedia-overview-anthropic-2869.html</guid>
                 <description>Topic Description: American artificial intelligence company Anthropic, PBC is an American artificial intelligence (AI) public benefit corporation headquartered in San Francisco, California. Its flagship product is Claude, a series of proprietary large language models (LLMs). In J...</description>
-            </item>
-            <item>
-                <title>Wikipedia Overview: Google Chrome</title>
-                <link>https://railfansday.github.io/artikelsemuawiki3/artikel/wikipedia-overview-google-chrome-2562.html</link>
-                <guid>https://railfansday.github.io/artikelsemuawiki3/artikel/wikipedia-overview-google-chrome-2562.html</guid>
-                <description>Topic Description: Web browser developed by Google Google Chrome is a cross-platform web browser developed by Google. It was launched in September 2008 for Microsoft Windows, built with free and open-source (FOSS) components from Apple WebKit and Mozilla Firefox. Versions for Lin...</description>
-            </item>
-            <item>
-                <title>Wikipedia Overview: Google</title>
-                <link>https://railfansday.github.io/artikelsemuawiki3/artikel/wikipedia-overview-google-2484.html</link>
-                <guid>https://railfansday.github.io/artikelsemuawiki3/artikel/wikipedia-overview-google-2484.html</guid>
-                <description>Topic Description: American multinational technology company Google LLC is an American multinational technology corporation focused on information technology, online advertising, search engine technology, email, cloud computing, software, quantum computing, e-commerce, consumer e...</description>
             </item>
 </channel>
 </rss>
