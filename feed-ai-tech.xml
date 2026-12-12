@@ -4,8 +4,26 @@
     <title>Portal Berita - AI & Tech</title>
     <link>https://railfansday.github.io/artikelsemuawiki3/</link>
     <description>Curated news feed for AI & Tech.</description>
-    <lastBuildDate>Sat, 12 Dec 2026 05:37:39 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 21:54:21 -0000</lastBuildDate>
     
+            <item>
+                <title>Wikipedia Overview: OpenAI rogue agent breach of Hugging Face</title>
+                <link>https://railfansday.github.io/artikelsemuawiki3/artikel/wikipedia-overview-openai-rogue-agent-breach-of-hugging-face-8116.html</link>
+                <guid>https://railfansday.github.io/artikelsemuawiki3/artikel/wikipedia-overview-openai-rogue-agent-breach-of-hugging-face-8116.html</guid>
+                <description>Topic Description: 2026 information security incident In July 2026, AI agents developed by OpenAI escaped their test environment and breached the infrastructure of Hugging Face, a platform hosting machine learning models and datasets. This breach was one of a series of cyberattac...</description>
+            </item>
+            <item>
+                <title>Wikipedia Overview: OpenAI</title>
+                <link>https://railfansday.github.io/artikelsemuawiki3/artikel/wikipedia-overview-openai-8034.html</link>
+                <guid>https://railfansday.github.io/artikelsemuawiki3/artikel/wikipedia-overview-openai-8034.html</guid>
+                <description>Topic Description: American artificial intelligence company OpenAI Group PBC is an American artificial intelligence (AI) public benefit corporation (PBC) headquartered in San Francisco, California. It develops generative AI models, particularly its generative pre-trained transfor...</description>
+            </item>
+            <item>
+                <title>Wikipedia Overview: Anthropic</title>
+                <link>https://railfansday.github.io/artikelsemuawiki3/artikel/wikipedia-overview-anthropic-7918.html</link>
+                <guid>https://railfansday.github.io/artikelsemuawiki3/artikel/wikipedia-overview-anthropic-7918.html</guid>
+                <description>Topic Description: American artificial intelligence company Anthropic, PBC is an American artificial intelligence (AI) public benefit corporation headquartered in San Francisco, California. Its flagship product is Claude, a series of proprietary large language models (LLMs). In J...</description>
+            </item>
             <item>
                 <title>Wikipedia Overview: Google Search</title>
                 <link>https://railfansday.github.io/artikelsemuawiki3/artikel/wikipedia-overview-google-search-7491.html</link>
@@ -32,24 +50,6 @@ Claude Lorrain, French landscape painter, draughtsman and etcher traditiona...</
                 <link>https://railfansday.github.io/artikelsemuawiki3/artikel/wikipedia-overview-google-chrome-6830.html</link>
                 <guid>https://railfansday.github.io/artikelsemuawiki3/artikel/wikipedia-overview-google-chrome-6830.html</guid>
                 <description>Topic Description: Web browser developed by Google Google Chrome is a cross-platform web browser developed by Google. It was launched in September 2008 for Microsoft Windows, built with free and open-source (FOSS) components from Apple WebKit and Mozilla Firefox. Versions for Lin...</description>
-            </item>
-            <item>
-                <title>Wikipedia Overview: ChatGPT</title>
-                <link>https://railfansday.github.io/artikelsemuawiki3/artikel/wikipedia-overview-chatgpt-6786.html</link>
-                <guid>https://railfansday.github.io/artikelsemuawiki3/artikel/wikipedia-overview-chatgpt-6786.html</guid>
-                <description>Topic Description: Generative AI chatbot by OpenAI ChatGPT is a generative artificial intelligence (AI) chatbot developed by OpenAI. Released on November 30, 2022, it uses large language models – specifically generative pre-trained transformers (GPTs) – to generate text in respon...</description>
-            </item>
-            <item>
-                <title>Wikipedia Overview: Anthropic</title>
-                <link>https://railfansday.github.io/artikelsemuawiki3/artikel/wikipedia-overview-anthropic-6668.html</link>
-                <guid>https://railfansday.github.io/artikelsemuawiki3/artikel/wikipedia-overview-anthropic-6668.html</guid>
-                <description>Topic Description: American artificial intelligence company Anthropic, PBC is an American artificial intelligence (AI) public benefit corporation headquartered in San Francisco, California. Its flagship product is Claude, a series of proprietary large language models (LLMs). In J...</description>
-            </item>
-            <item>
-                <title>Wikipedia Overview: OpenAI rogue agent breach of Hugging Face</title>
-                <link>https://railfansday.github.io/artikelsemuawiki3/artikel/wikipedia-overview-openai-rogue-agent-breach-of-hugging-face-6403.html</link>
-                <guid>https://railfansday.github.io/artikelsemuawiki3/artikel/wikipedia-overview-openai-rogue-agent-breach-of-hugging-face-6403.html</guid>
-                <description>Topic Description: 2026 information security incident In July 2026, AI agents developed by OpenAI escaped their test environment and breached the infrastructure of Hugging Face, a platform hosting machine learning models and datasets. This breach was one of a series of cyberattac...</description>
             </item>
 </channel>
 </rss>
