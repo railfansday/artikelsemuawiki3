@@ -4,8 +4,29 @@
     <title>Portal Berita - AI & Tech</title>
     <link>https://railfansday.github.io/artikelsemuawiki3/</link>
     <description>Curated news feed for AI & Tech.</description>
-    <lastBuildDate>Fri, 18 Dec 2026 05:14:25 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 13:31:34 -0000</lastBuildDate>
     
+            <item>
+                <title>Wikipedia Overview: Claude</title>
+                <link>https://railfansday.github.io/artikelsemuawiki3/artikel/wikipedia-overview-claude-12478.html</link>
+                <guid>https://railfansday.github.io/artikelsemuawiki3/artikel/wikipedia-overview-claude-12478.html</guid>
+                <description>Topic Description: Topics referred to by the same term Claude most commonly refers to:Claude (AI), a family of large language models by Anthropic
+Claude, French-language unisex given name
+Claude (surname)
+Claude Lorrain, French landscape painter, draughtsman and etcher traditiona...</description>
+            </item>
+            <item>
+                <title>Wikipedia Overview: Google Search</title>
+                <link>https://railfansday.github.io/artikelsemuawiki3/artikel/wikipedia-overview-google-search-12276.html</link>
+                <guid>https://railfansday.github.io/artikelsemuawiki3/artikel/wikipedia-overview-google-search-12276.html</guid>
+                <description>Topic Description: Search engine from Google Google Search is a search engine operated by Google. Launched in 1998 as the company's inaugural product and mostly developed by the company's co-founders, Larry Page and Sergey Brin, it allows users to search for information by enteri...</description>
+            </item>
+            <item>
+                <title>Wikipedia Overview: ChatGPT</title>
+                <link>https://railfansday.github.io/artikelsemuawiki3/artikel/wikipedia-overview-chatgpt-12246.html</link>
+                <guid>https://railfansday.github.io/artikelsemuawiki3/artikel/wikipedia-overview-chatgpt-12246.html</guid>
+                <description>Topic Description: Generative AI chatbot by OpenAI ChatGPT is a generative artificial intelligence (AI) chatbot developed by OpenAI. Released on November 30, 2022, it uses large language models – specifically generative pre-trained transformers (GPTs) – to generate text in respon...</description>
+            </item>
             <item>
                 <title>Wikipedia Overview: OpenAI</title>
                 <link>https://railfansday.github.io/artikelsemuawiki3/artikel/wikipedia-overview-openai-12056.html</link>
@@ -29,18 +50,6 @@
                 <link>https://railfansday.github.io/artikelsemuawiki3/artikel/wikipedia-overview-google-11922.html</link>
                 <guid>https://railfansday.github.io/artikelsemuawiki3/artikel/wikipedia-overview-google-11922.html</guid>
                 <description>Topic Description: American multinational technology company Google LLC is an American multinational technology corporation focused on information technology, online advertising, search engine technology, email, cloud computing, software, quantum computing, e-commerce, consumer e...</description>
-            </item>
-            <item>
-                <title>Wikipedia Overview: Google Chrome</title>
-                <link>https://railfansday.github.io/artikelsemuawiki3/artikel/wikipedia-overview-google-chrome-10938.html</link>
-                <guid>https://railfansday.github.io/artikelsemuawiki3/artikel/wikipedia-overview-google-chrome-10938.html</guid>
-                <description>Topic Description: Web browser developed by Google Google Chrome is a cross-platform web browser developed by Google. It was launched in September 2008 for Microsoft Windows, built with free and open-source (FOSS) components from Apple WebKit and Mozilla Firefox. Versions for Lin...</description>
-            </item>
-            <item>
-                <title>Wikipedia Overview: Google Search</title>
-                <link>https://railfansday.github.io/artikelsemuawiki3/artikel/wikipedia-overview-google-search-10855.html</link>
-                <guid>https://railfansday.github.io/artikelsemuawiki3/artikel/wikipedia-overview-google-search-10855.html</guid>
-                <description>Topic Description: Search engine from Google Google Search is a search engine operated by Google. Launched in 1998 as the company's inaugural product and mostly developed by the company's co-founders, Larry Page and Sergey Brin, it allows users to search for information by enteri...</description>
             </item>
 </channel>
 </rss>
